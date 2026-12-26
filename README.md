@@ -1,18 +1,18 @@
-<img src="https://storage.googleapis.com/davia-public-assets/open-package/davia_open_repo_banner.png" alt="Davia Banner" style="border-radius: 20px; width: 100%;" />
+<img src="https://cdn.davia.ai/workspace/open-package/davia_open_repo_banner.png" alt="Davia Banner" style="border-radius: 20px; width: 100%;" />
 
 ---
 
 <div align="center">
 
-[![Website](https://storage.googleapis.com/davia-public-assets/open-package/badges/website-badge.svg?v=1)](https://davia.ai?utm_source=github-readme)
+[![Website](https://cdn.davia.ai/workspace/open-package/badges/website-badge.svg?v=1)](https://davia.ai?utm_source=github-readme)
 &nbsp;
-[![Docs](https://storage.googleapis.com/davia-public-assets/open-package/badges/docs-badge.svg?v=1)](https://docs.davia.ai?utm_source=github-readme)
+[![Docs](https://cdn.davia.ai/workspace/open-package/badges/docs-badge.svg?v=1)](https://docs.davia.ai?utm_source=github-readme)
 &nbsp;
-[![Package](https://storage.googleapis.com/davia-public-assets/open-package/badges/package-badge.svg?v=1)](https://www.npmjs.com/package/davia?utm_source=github-readme)
+[![Package](https://cdn.davia.ai/workspace/open-package/badges/package-badge.svg?v=1)](https://www.npmjs.com/package/davia?utm_source=github-readme)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![Discord](https://storage.googleapis.com/davia-public-assets/open-package/badges/discord-badge.svg?v=1)](https://discord.gg/A79mEzP8me)
+[![Discord](https://cdn.davia.ai/workspace/open-package/badges/discord-badge.svg?v=1)](https://discord.gg/A79mEzP8me)
 &nbsp;
-[![Cloud](https://storage.googleapis.com/davia-public-assets/open-package/badges/cloud-badge.svg?v=1)](https://davia.ai/login?utm_source=github-readme)
+[![Cloud](https://cdn.davia.ai/workspace/open-package/badges/cloud-badge.svg?v=1)](https://davia.ai/login?utm_source=github-readme)
 
 </div>
 
@@ -20,7 +20,7 @@
 
 Davia is an **open-source tool** designed for **AI coding agents** to generate **interactive internal documentation** for your codebase. When your AI coding agent uses Davia, it writes documentation files locally with **interactive visualizations** and **editable whiteboards** that you can edit in a **Notion-like platform** or locally in your **IDE**.
 
-<img src="https://storage.googleapis.com/davia-public-assets/landing-gif/excalidraw.png" alt="Excalidraw Example" style="border-radius: 20px; width: 100%; max-width: 400px; display: block; margin: 20px auto;" />
+<img src="https://cdn.davia.ai/workspace/landing-gif/excalidraw.png" alt="Excalidraw Example" style="border-radius: 20px; width: 100%; max-width: 400px; display: block; margin: 20px auto;" />
 
 ---
 
@@ -77,7 +77,7 @@ This command will:
 
 This is the view you'll have after sending your docs to the workspace:
 
-<img src="https://storage.googleapis.com/davia-public-assets/landing-gif/workspace-view.png" alt="Design Agent Example" style="border-radius: 20px; width: 100%; max-width: 1200px; display: block; margin: 20px auto;" />
+<img src="https://cdn.davia.ai/workspace/landing-gif/workspace-view.png" alt="Design Agent Example" style="border-radius: 20px; width: 100%; max-width: 1200px; display: block; margin: 20px auto;" />
 
 ---
 
